@@ -5,13 +5,11 @@ https://www.amazon.co.jp/Atom%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80%E2%94%80%E2%94
 # コマンド一覧
 |操作|コマンド|
 |:-----------|------------:|
+|エンコード|Ctrl + Shift + u|
 |||
-                                          <thead>
-                                            <th>操作</th><th>コマンド</th>
-                                          </thead>
-                                          <tbody>
-                                            <tr>
-                                              <td>エンコード</td><td>Ctrl + Shift + u</td>
-                                            </tr>
+|||
+|||
+|||
+
 </tbody>
 </table>
