@@ -9,15 +9,36 @@ https://www.amazon.co.jp/Atom%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80%E2%94%80%E2%94
 |シンタックスチェック|Ctrl + Shift + l|
 |別名保存|Shift + Cmd + s|
 |ファイル検索|Cmd + p|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|ファイル切り替え|Cmd + b|
+|git statusから開く|Shift + Cmd + b|
+|ツリービューにフォーカス|Shift + Cmd + ¥|
+|ペインにフォーカス|Ctrl + 0|
+|ファイル作成|a|
+|ディレクトリ作成|Shift + a|
+|ファイル/ディレクトリ移動|m|
+|ファイル/ディレクトリ複製|d|
+|ファイル/ディレクトリのフルパスをコピー|Ctrl + Shift + c|
+|○番ペインを開く|Cmd + 数字|
+|ペイン縦分割|Cmd + k up|
+|ペイン横分割|Cmd + k right|
+|単語単位の移動|Alt + right|
+|行番号ジャンプ|Ctrl + g|
+|ファイルシンボルへのジャンプ|Cmd + r|
+|行のブックマーク|Cmd + F2|
+|ブックマーク一覧の表示|Ctrl + F2|
+|ブックマークへのジャンプ|Shift + F2|
+|単語の選択|Shift + Ctrl + w|
+|現在行の選択|Cmd + l|
+|末尾までの選択|Shift + Ctrl + e|
+|大文字|Cmd + k; Cmd + u|
+|小文字|Cmd + k; Cmd + l|
+|文字列反転|Ctrl + t|
+|コメントアウト|Cmd + /|
+|行つなぎ|Cmd + j|
+|行頭までの削除|Cmd + delete|
+|行コピー|Shift + Cmd + d|
+|行入れ替え|Ctrl + Cmd + up|
+|文字列置換|Alt + Cmd + f|
 
 </tbody>
 </table>
